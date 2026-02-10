@@ -1,0 +1,35 @@
+{
+  "model": {
+    "layers": [
+      { "units": 128, "activation": "relu" },
+      { "units": 64, "activation": "relu" },
+      { "units": 3, "activation": "softmax" }
+    ],
+    "inputShape": [4]
+  },
+  "compile": {
+    "optimizer": "adam",
+    "loss": "categoricalCrossentropy",
+    "metrics": ["accuracy"]
+  },
+  "training": {
+    "epochs": 100,
+    "batchSize": 16,
+    "validationSplit": 0.2,
+    "shuffle": true,
+    "earlyStopping": {
+      "enabled": true,
+      "monitor": "val_loss",
+      "patience": 10,
+      "minDelta": 0.001
+    }
+  },
+  "data": {
+    "numSamples": 150,
+    "numFeatures": 4,
+    "numClasses": 3
+  },
+  "save": {
+    "path": "file://./saved_models/classifier"
+  }
+}

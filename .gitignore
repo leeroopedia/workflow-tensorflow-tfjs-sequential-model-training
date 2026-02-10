@@ -1,0 +1,6 @@
+node_modules/
+saved_models/
+*.bin
+.DS_Store
+npm-debug.log
+package-lock.json

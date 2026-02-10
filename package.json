@@ -1,0 +1,27 @@
+{
+  "name": "workflow-tensorflow-tfjs-sequential-model-training",
+  "version": "1.0.0",
+  "description": "Build, compile, train, evaluate, and run inference on a Sequential neural network using the TensorFlow.js Layers API",
+  "main": "src/index.js",
+  "scripts": {
+    "train": "node scripts/train.js",
+    "evaluate": "node scripts/evaluate.js",
+    "predict": "node scripts/predict.js",
+    "example:regression": "node examples/regression.js",
+    "example:classification": "node examples/classification.js",
+    "test": "node tests/test_pipeline.js"
+  },
+  "keywords": [
+    "tensorflow",
+    "tfjs",
+    "machine-learning",
+    "neural-network",
+    "sequential-model",
+    "deep-learning",
+    "training"
+  ],
+  "license": "Apache-2.0",
+  "dependencies": {
+    "@tensorflow/tfjs-node": "^4.0.0"
+  }
+}

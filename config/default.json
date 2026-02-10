@@ -1,0 +1,34 @@
+{
+  "model": {
+    "layers": [
+      { "units": 64, "activation": "relu" },
+      { "units": 32, "activation": "relu" },
+      { "units": 1, "activation": "linear" }
+    ],
+    "inputShape": [10]
+  },
+  "compile": {
+    "optimizer": "adam",
+    "loss": "meanSquaredError",
+    "metrics": ["mae"]
+  },
+  "training": {
+    "epochs": 50,
+    "batchSize": 32,
+    "validationSplit": 0.2,
+    "shuffle": true,
+    "earlyStopping": {
+      "enabled": true,
+      "monitor": "val_loss",
+      "patience": 5,
+      "minDelta": 0.001
+    }
+  },
+  "data": {
+    "numSamples": 1000,
+    "numFeatures": 10
+  },
+  "save": {
+    "path": "file://./saved_models/my-model"
+  }
+}
